@@ -65,3 +65,7 @@ Install Rosetta 2: `/usr/sbin/softwareupdate --install-rosetta --agree-to-licens
 ### Debug Widget Tree Updates
 
 Set the environment variable `IVY_DUMP_WIDGET_TREES` to `1` to log widget tree updates to dump.ljson in the working directory.
+
+```bash
+$env:IVY_DUMP_WIDGET_TREES = "1"
+```
